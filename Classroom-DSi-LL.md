@@ -1,4 +1,4 @@
-The Classroom DSi LL is a special DSi that has exclusive DSiWare on it. [Voodooween](www.voodooween.com), a serious collector of development, kiosk & obscure hardware, has the only known unit of this specific DSi LL however there are probably more in the wild.
+The Classroom DSi LL is a special DSi that has exclusive DSiWare on it. [Voodooween](www.voodooween.com), a serious collector of development, kiosk & obscure hardware, has the only photographed unit however he has confirmed that he bought it in 2017 when a japanese seller was selling about 500 to 600 of them. This means there could be well over a thousand of these in the wild.
 
 # Pictures
 ![Closed on top](https://cdn.discordapp.com/attachments/582538776014749696/582956937847767062/IMG_20190528_172837.jpg)
