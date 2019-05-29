@@ -21,12 +21,12 @@ Pre-installed on all launch day International DSis. It added the DSi Menu's star
 # System Menu 1.4
 Released July 29, 2009 in Japan
 
-Added Facebook support in the DSi Camera uploading selected photos to a Photos from Nintendo DSi album. A new update for the DSi Browser came out including Opera Mobile 9.50/507 and all flashcarts and now blocked. Pre-installed on later international DSis and all DSi XL/LLs. If you don't update from 1.3 to 1.4 and similar thing will happen with the 1.2 to 1.3 internet blockage, 1.3 will refuse access to the DSi Shop.
+Added Facebook support in the DSi Camera uploading selected photos to a Photos from Nintendo DSi album. A new update for the DSi Browser came out including Opera Mobile 9.50/507 and all flashcarts are now blocked. Pre-installed on later international DSis and all DSi XL/LLs. If you don't update from 1.3 to 1.4 a similar thing will happen with the 1.2 to 1.3 internet blockage, 1.3 will refuse access to the DSi Shop.
 
 # System Menu 1.4 (Hidden Update)
-Released February 2010
+Released February, 2010
 
-This is an optional update where the version data still displays 1.4. This upgrade the Nintendo Zone Vieiwer to version 3 and all uploaded photos to Facebook will recognize it as a Nintendo DSi instead of a generic Facebook Mobile device. Even if you are on the July 2009 update, you can still access the DSi Shop
+This is an optional update where the version data still displays 1.4. This upgrade the Nintendo Zone Viewer to version 3 and all uploaded photos to Facebook will recognize it as a Nintendo DSi instead of a generic Facebook Mobile device. Even if you are on the July 2009 update, you can still access the DSi Shop
 
 # System Menu 1.4.1
 Released September 7, 2010 in all regions
